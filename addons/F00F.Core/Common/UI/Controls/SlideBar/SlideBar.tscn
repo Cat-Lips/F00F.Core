@@ -1,0 +1,24 @@
+[gd_scene format=3 uid="uid://dl0cgqssb0f0o"]
+
+[ext_resource type="Script" uid="uid://b4gs6uhxaq4fd" path="res://addons/F00F.Core/Common/UI/Controls/SlideBar/SlideBar.cs" id="1_c3uhg"]
+
+[node name="SlideBar" type="HBoxContainer" unique_id=1130560122]
+offset_right = 75.0
+offset_bottom = 31.0
+script = ExtResource("1_c3uhg")
+AutoOpen = true
+TitleText = "TITLE"
+
+[node name="Title" type="Label" parent="." unique_id=756598524]
+layout_mode = 2
+mouse_filter = 1
+text = "TITLE"
+
+[node name="Sep" type="Label" parent="." unique_id=242242498]
+visible = false
+layout_mode = 2
+text = " > "
+
+[node name="Content" type="HBoxContainer" parent="." unique_id=478299627]
+visible = false
+layout_mode = 2
